@@ -1,0 +1,214 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git branch -D:*)",
+      "Bash(git commit --amend:*)",
+      "Bash(git push --force-with-lease:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push --mirror:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin --delete:*)",
+      "Bash(git stash clear:*)",
+      "Bash(git stash drop:*)",
+      "Bash(rtk git branch -D:*)",
+      "Bash(rtk git commit --amend:*)",
+      "Bash(rtk git push --force-with-lease:*)",
+      "Bash(rtk git push --force:*)",
+      "Bash(rtk git push --mirror:*)",
+      "Bash(rtk git push -f:*)",
+      "Bash(rtk git push origin --delete:*)",
+      "Bash(rtk git stash clear:*)",
+      "Bash(rtk git stash drop:*)"
+    ]
+  },
+  "model": "fable",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/rtk-rewrite.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|Edit|Write|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/guard.py",
+            "timeout": 5,
+            "statusMessage": "Garde-fou..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/cognitive-posture.sh",
+            "timeout": 3,
+            "statusMessage": "Posture cognitive..."
+          },
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/scripts/ssd-check.sh --hook",
+            "timeout": 3,
+            "statusMessage": "SSD externe..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/scripts/dod-check.py",
+            "timeout": 150,
+            "statusMessage": "Definition of Done check..."
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/agent-rules.py",
+            "timeout": 5,
+            "statusMessage": "Règles sous-agent..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(Edit|Write)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/edit-check.py",
+            "timeout": 10,
+            "statusMessage": "Edit check..."
+          }
+        ]
+      },
+      {
+        "matcher": "^(Bash|mcp__.*__(create_repository|fork_repository))$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/repo-collab.py",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/scripts/dod-snapshot.py",
+            "timeout": 5,
+            "statusMessage": "Empreinte DoD..."
+          },
+          {
+            "type": "command",
+            "command": "/Users/caracole/.claude/hooks/projets-proches.py",
+            "timeout": 8,
+            "statusMessage": "Projets proches..."
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash /Users/caracole/.claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "playground@claude-plugins-official": false,
+    "frontend-design@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "code-review@claude-plugins-official": false,
+    "github@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": false,
+    "skill-creator@claude-plugins-official": false,
+    "obsidian@obsidian-skills": true,
+    "minimalist-entrepreneur@minimalist-entrepreneur": false,
+    "marketing-skills@marketingskills": true,
+    "runpod@runpod": true
+  },
+  "extraKnownMarketplaces": {
+    "obsidian-skills": {
+      "source": {
+        "source": "github",
+        "repo": "kepano/obsidian-skills"
+      }
+    },
+    "minimalist-entrepreneur": {
+      "source": {
+        "source": "github",
+        "repo": "slavingia/skills"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "runpod": {
+      "source": {
+        "source": "github",
+        "repo": "runpod/runpod-plugins-official"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5": {
+      "effortLevel": "high",
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "high",
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high",
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    }
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "agentPushNotifEnabled": true
+}

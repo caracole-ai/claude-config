@@ -1,0 +1,53 @@
+# Dépôt public : configuration Claude Code seule.
+# Tout est ignoré par défaut ; seuls les chemins autorisés ci-dessous sont suivis.
+# Ce dépôt est un export (scripts/publish-config.sh) : rien ne s'édite ici à la main,
+# sauf README.md et ce fichier.
+*
+
+!.gitignore
+!README.md
+!CLAUDE.md
+!settings.json
+
+!hooks/
+!hooks/**
+
+!scripts/
+!scripts/**
+
+!skills/
+!skills/fal-assets/
+!skills/fal-assets/**
+
+!plugins/
+!plugins/installed_plugins.json
+!plugins/blocklist.json
+!plugins/known_marketplaces.json
+
+# Journaux écrits à côté des scripts
+scripts/*.log
+
+# Tout fichier susceptible de contenir des clés, même sous un dossier autorisé.
+# Placé après les « ! » : la dernière règle qui correspond l'emporte.
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*credentials*
+*secret*.json
+*secrets*.json
+*token*.json
+.netrc
+.npmrc
+.pypirc
+
+# Les mémoires de projets vivent dans un dépôt privé séparé. Jamais ici.
+projects/

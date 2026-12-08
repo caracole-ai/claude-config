@@ -1,0 +1,15 @@
+{
+  "_doc": [
+    "Règles du hook UserPromptSubmit hooks/projets-proches.py : sur les premiers prompts d'un projet naissant, demande à Claude de chercher ce qui existe déjà et d'en donner un listing, si le prompt énonce une idée à construire.",
+    "Naissant : décidé une fois, à la première vue du projet. Dépôt git d'au plus max_commits commits, ou dossier hors git d'au plus max_entrees entrées visibles, sans session Claude antérieure.",
+    "max_prompts : nombre de prompts d'un projet qui reçoivent la consigne. Une commande /… ou un prompt de moins de min_caracteres ne compte pas.",
+    "entrypoints_ignores : préfixes de CLAUDE_CODE_ENTRYPOINT sans consigne (les pipelines claude -p).",
+    "Toujours informatif (additionalContext), jamais bloquant. Kill-switch : touch ~/.claude/projets-proches.off."
+  ],
+  "max_prompts": 3,
+  "max_commits": 3,
+  "max_entrees": 10,
+  "min_caracteres": 20,
+  "entrypoints_ignores": ["sdk"],
+  "consigne": "[projets-proches] Projet naissant (prompt {n}/{max}). À appliquer si, et seulement si, ce message énonce une idée de projet ou de produit à construire et qu'aucun listing n'a déjà été donné pour cette idée ; sinon ignore cette consigne sans en parler.\nAvant tout travail, cherche sur le web ce qui existe déjà (WebSearch, à charger avec ToolSearch s'il est différé) : produits, projets open source, articles qui les comparent. Les requêtes généralisent l'idée : ni nom de client, ni donnée personnelle, ni secret.\nDonne un listing de 3 à 8 projets, du plus proche au plus lointain. Pour chacun : nom et lien, ce qu'il fait en une phrase, son état tel que tu l'as vu (actif ou non, licence ou prix), en quoi il se rapproche de l'idée et en quoi il s'en écarte, ce qu'on pourrait lui reprendre. Rien de mémoire : un projet sans lien trouvé dans cette recherche ne figure pas. Si la recherche ne trouve rien de proche, dis-le et dis ce que tu as cherché.\nFinis par un verdict tranché : utiliser un existant, partir d'un existant, ou construire, avec la raison. Si un existant couvre l'essentiel, arrête-toi là avant de coder, pour que l'utilisateur décide. Sinon, enchaîne sur sa demande."
+}

@@ -1,0 +1,7 @@
+{
+  "_doc": "Réglages de scripts/browser-reaper.py (lancé par launchd toutes les 5 min, agent ~/Library/LaunchAgents/fr.caracole.browser-reaper.plist).",
+  "idle_minutes": 30,
+  "idle_cpu_percent": 1.0,
+  "max_age_hours": 12,
+  "orphan_launchers": ["hyperframes preview"]
+}

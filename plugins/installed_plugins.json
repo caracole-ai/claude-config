@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "plugins": {
+    "playground@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/playground/c089d18a459b",
+        "version": "c089d18a459b",
+        "installedAt": "2026-03-14T13:59:03.818Z",
+        "lastUpdated": "2026-12-08T09:30:14.883Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1",
+        "version": "1.1.1",
+        "installedAt": "2026-03-28T13:51:40.615Z",
+        "lastUpdated": "2026-10-27T21:45:44.388Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/context7/c089d18a459b",
+        "version": "c089d18a459b",
+        "installedAt": "2026-03-28T13:52:08.777Z",
+        "lastUpdated": "2026-12-08T09:30:14.881Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/code-review/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-03-28T13:52:30.477Z",
+        "lastUpdated": "2026-10-27T21:45:44.389Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/github/c089d18a459b",
+        "version": "c089d18a459b",
+        "installedAt": "2026-03-28T13:52:46.322Z",
+        "lastUpdated": "2026-12-08T09:30:14.880Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/feature-dev/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-03-28T13:54:51.116Z",
+        "lastUpdated": "2026-10-27T21:45:44.388Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/code-simplifier/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-30T12:04:40.391Z",
+        "lastUpdated": "2026-03-30T12:04:40.391Z"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/claude-plugins-official/skill-creator/c089d18a459b",
+        "version": "c089d18a459b",
+        "installedAt": "2026-04-04T11:37:36.315Z",
+        "lastUpdated": "2026-12-08T09:30:14.885Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      }
+    ],
+    "obsidian@obsidian-skills": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/obsidian-skills/obsidian/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-04-06T13:10:34.513Z",
+        "lastUpdated": "2026-04-06T13:10:34.513Z",
+        "gitCommitSha": "fa1e131a014576ff8f8919f191a7ca8d8fded39b"
+      }
+    ],
+    "minimalist-entrepreneur@minimalist-entrepreneur": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/minimalist-entrepreneur/minimalist-entrepreneur/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-04-07T22:03:51.304Z",
+        "lastUpdated": "2026-04-07T22:03:51.304Z",
+        "gitCommitSha": "dda3ec9475644b5691529d7bfd8f4a9bc2db8e93"
+      }
+    ],
+    "marketing-skills@marketingskills": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/marketingskills/marketing-skills/2.11.1",
+        "version": "2.11.1",
+        "installedAt": "2026-09-24T19:12:47.468Z",
+        "lastUpdated": "2026-09-24T19:12:47.468Z",
+        "gitCommitSha": "5b2c0007766c6a1cf1d53fd8fc73e979e0821022"
+      }
+    ],
+    "runpod@runpod": [
+      {
+        "scope": "user",
+        "installPath": "/Users/caracole/.claude/plugins/cache/runpod/runpod/1.8.0",
+        "version": "1.8.0",
+        "installedAt": "2026-10-21T22:07:21.929Z",
+        "lastUpdated": "2026-10-21T22:07:21.929Z",
+        "gitCommitSha": "f45f2595e6653ea6b64fc2aa8f05a4fe608f387f"
+      }
+    ]
+  }
+}

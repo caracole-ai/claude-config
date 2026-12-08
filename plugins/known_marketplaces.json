@@ -1,0 +1,42 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/caracole/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-12-08T09:30:14.858Z"
+  },
+  "obsidian-skills": {
+    "source": {
+      "source": "github",
+      "repo": "kepano/obsidian-skills"
+    },
+    "installLocation": "/Users/caracole/.claude/plugins/marketplaces/obsidian-skills",
+    "lastUpdated": "2026-04-06T13:10:19.360Z"
+  },
+  "minimalist-entrepreneur": {
+    "source": {
+      "source": "github",
+      "repo": "slavingia/skills"
+    },
+    "installLocation": "/Users/caracole/.claude/plugins/marketplaces/minimalist-entrepreneur",
+    "lastUpdated": "2026-04-07T22:03:37.310Z"
+  },
+  "marketingskills": {
+    "source": {
+      "source": "github",
+      "repo": "coreyhaines31/marketingskills"
+    },
+    "installLocation": "/Users/caracole/.claude/plugins/marketplaces/marketingskills",
+    "lastUpdated": "2026-09-24T19:12:46.364Z"
+  },
+  "runpod": {
+    "source": {
+      "source": "github",
+      "repo": "runpod/runpod-plugins-official"
+    },
+    "installLocation": "/Users/caracole/.claude/plugins/marketplaces/runpod",
+    "lastUpdated": "2026-10-21T22:07:21.280Z"
+  }
+}

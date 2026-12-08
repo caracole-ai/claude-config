@@ -1,0 +1,22 @@
+{
+  "_doc": [
+    "Règles de hooks/typecheck.py, appelé par scripts/dod-check.py (hook Stop) : vérification de types du projet en fin de tour.",
+    "extensions : un Edit/Write du tour sur l'une d'elles déclenche la vérification (sauf si le modèle a déjà lancé un typecheck après la dernière édition, cf. dod-check.py).",
+    "scripts : nom du script package.json à lancer, dans l'ordre ; le package.json le plus proche du fichier édité qui en définit un gagne. Aucun binaire n'est deviné : le projet dit comment il se vérifie (tsc, vue-tsc, nuxt typecheck, turbo…).",
+    "lockfiles : gestionnaire choisi d'après le premier lockfile trouvé en remontant depuis le package.json ; npm par défaut.",
+    "Erreurs signalées = erreurs nouvelles, comparées au dernier passage (cache par package, clé fichier|code|message, sans numéro de ligne). Premier passage sans cache : seulement les erreurs des fichiers édités dans le tour.",
+    "timeout_s : budget total pour tous les packages du tour ; dépassé = rien signalé, une ligne stderr. Le timeout du hook Stop (settings.json) doit rester au-dessus.",
+    "Kill-switch : touch ~/.claude/typecheck.off."
+  ],
+  "extensions": ["ts", "tsx", "mts", "cts", "vue"],
+  "scripts": ["typecheck", "type-check"],
+  "lockfiles": [
+    ["pnpm-lock.yaml", "pnpm"],
+    ["bun.lock", "bun"],
+    ["bun.lockb", "bun"],
+    ["yarn.lock", "yarn"],
+    ["package-lock.json", "npm"]
+  ],
+  "timeout_s": 120,
+  "max_errors": 15
+}

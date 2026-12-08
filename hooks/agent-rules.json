@@ -1,0 +1,29 @@
+{
+  "_doc": [
+    "Règles du hook SubagentStart hooks/agent-rules.py : quel digest injecter selon agent_type.",
+    "agent_type = subagent_type de l'appel Agent (Explore, Plan, general-purpose, claude-code-guide, feature-dev:code-reviewer, fork…).",
+    "readonly_types : agents de recherche/plan sans droit d'écriture -> agent-rules/readonly.md.",
+    "skip_types : aucune injection (fork hérite déjà de tout le contexte parent ; statusline-setup est cadré ; iris/hugo/stella = agents de prose du pipeline supreme, cadrés par leur skill — ni le format readonly ni le bloc DoD ne conviennent à leurs livrables).",
+    "Tout autre agent_type, y compris absent, vide ou inconnu -> agent-rules/mutating.md (surensemble, sûr par défaut).",
+    "Chemins des digests relatifs au dossier hooks/. Chaque digest <= 200 mots (vérifié par agent-rules-tests.sh)."
+  ],
+  "readonly_types": [
+    "Explore",
+    "Plan",
+    "claude-code-guide",
+    "feature-dev:code-explorer",
+    "feature-dev:code-architect",
+    "feature-dev:code-reviewer"
+  ],
+  "skip_types": [
+    "fork",
+    "statusline-setup",
+    "iris",
+    "hugo",
+    "stella"
+  ],
+  "digests": {
+    "readonly": "agent-rules/readonly.md",
+    "mutating": "agent-rules/mutating.md"
+  }
+}

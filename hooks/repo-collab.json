@@ -1,0 +1,12 @@
+{
+  "_doc": [
+    "Règles du hook PostToolUse hooks/repo-collab.py : après chaque création de dépôt GitHub dans une session (Bash gh repo create|fork, MCP create_repository|fork_repository), invite `collaborator` avec l'accès maximal.",
+    "Accès maximal : permission=admin si le propriétaire est une organisation ; sur un dépôt personnel GitHub refuse admin, le rôle collaborateur (write) est le maximum, sans paramètre.",
+    "Seuls les dépôts dont le compte gh est admin sont touchés : une URL de dépôt amont (fork) ou étranger présente dans la sortie est ignorée.",
+    "gh_candidates : premier exécutable trouvé, après `gh` sur le PATH du hook.",
+    "Toujours informatif (additionalContext), jamais bloquant. Kill-switch : touch ~/.claude/repo-collab.off."
+  ],
+  "collaborator": "joechipjoechip",
+  "timeout_s": 15,
+  "gh_candidates": ["/opt/homebrew/bin/gh", "/usr/local/bin/gh"]
+}
